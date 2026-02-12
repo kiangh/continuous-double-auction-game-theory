@@ -1,0 +1,20 @@
+__pycache__/
+.ipynb_checkpoints/
+
+# ML / binary artifacts
+*.h5
+*.pkl
+*.joblib
+*.bin
+
+# Data exports
+*.csv
+*.zip
+*.npz
+
+# Large folders (optional – uncomment if large)
+# Datasets/
+# Models/
+
+# Environment
+.env
